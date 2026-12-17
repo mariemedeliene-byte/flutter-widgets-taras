@@ -59,7 +59,11 @@ class _HomeScreenState extends State<HomeScreen> {
               label: Text('$cart'),
               child: const Icon(Icons.storefront_outlined),
             ),
-            selectedIcon: const Icon(Icons.storefront),
+            selectedIcon: Badge(
+              isLabelVisible: cart > 0,
+              label: Text('$cart'),
+              child: const Icon(Icons.storefront),
+            ),
             label: 'Каталог',
           ),
           const NavigationDestination(
