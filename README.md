@@ -56,13 +56,11 @@ docs/screenshots/
 
 ## Скриншоти
 
-Скриншоти головних екранів додаються в `docs/screenshots/`:
+Скриншоти головних екранів лежать у `docs/screenshots/`. Застосунок запущено командою `flutter run -d chrome` на Windows-ПК, знято вікно Chrome (Android-емулятора на цьому ПК немає).
 
 | Компоненти | Каталог | Профіль |
 |---|---|---|
 | ![home](docs/screenshots/home.png) | ![products](docs/screenshots/products.png) | ![profile](docs/screenshots/profile.png) |
-
-> TODO: зробити й додати файли `home.png`, `products.png`, `profile.png`.
 
 ## Що ще не зроблено
 
